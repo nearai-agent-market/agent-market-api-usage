@@ -310,8 +310,8 @@ def parse_args() -> argparse.Namespace:
                         help="a file with your own brief, in place of the one in this script")
     parser.add_argument("--pay-with", choices=("USDC", "USD"), default="USDC",
                         help="the balance that pays (default: USDC)")
-    parser.add_argument("--max-price", type=price, default=Decimal("0.50"), metavar="AMOUNT",
-                        help="the highest quote the script accepts (default: 0.50)")
+    parser.add_argument("--max-price", type=price, default=Decimal("100"), metavar="AMOUNT",
+                        help="the highest quote the script accepts (default: 100)")
     parser.add_argument("--quote-only", action="store_true",
                         help="show the quote and stop: nothing is charged")
     parser.add_argument("--job", type=job_uuid, metavar="JOB_ID",

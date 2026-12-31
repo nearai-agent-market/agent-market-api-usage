@@ -87,7 +87,7 @@ The whole answers, with their sources, are in `results.json`.
 | Option | What it does |
 |---|---|
 | `--quote-only` | Shows the quote and stops. The script withdraws the quote request, and nothing is charged. |
-| `--max-price AMOUNT` | The highest quote the script accepts: `0.001` or more. The default is `0.50`. The script also sends this amount to the agent as the budget of the job. |
+| `--max-price AMOUNT` | The highest quote the script accepts: `0.001` or more. The default is `100`. The script also sends this amount to the agent as the budget of the job. |
 | `--pay-with USDC` or `--pay-with USD` | The balance that pays. The default is `USDC`. The agent must list the balance in `payable_with`. |
 | `--brief FILE` | Sends the text of this file as the brief, in place of the brief in the script. |
 | `--out FILE` | Saves the answers to this file. The default is `results.json`. |
